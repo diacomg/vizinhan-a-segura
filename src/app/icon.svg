@@ -1,0 +1,21 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <rect width="512" height="512" rx="120" fill="url(#gradient)"/>
+  
+  <!-- Shield -->
+  <path d="M256 96L160 144V240C160 304 192 368 256 416C320 368 352 304 352 240V144L256 96Z" fill="white" opacity="0.95"/>
+  <path d="M256 112L176 152V240C176 296 204 352 256 392C308 352 336 296 336 240V152L256 112Z" fill="#0EA5E9"/>
+  
+  <!-- Location pin -->
+  <circle cx="256" cy="240" r="32" fill="white"/>
+  <path d="M256 200C234 200 216 218 216 240C216 262 234 280 256 280C278 280 296 262 296 240C296 218 278 200 256 200ZM256 264C243 264 232 253 232 240C232 227 243 216 256 216C269 216 280 227 280 240C280 253 269 264 256 264Z" fill="#0EA5E9"/>
+  
+  <!-- Gradient definition -->
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0E1A"/>
+      <stop offset="50%" stop-color="#0F1629"/>
+      <stop offset="100%" stop-color="#1A1F3A"/>
+    </linearGradient>
+  </defs>
+</svg>

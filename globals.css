@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+/* Estilos do Leaflet */
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  /* Cores personalizadas */
+  --color-primary: oklch(0.6 0.2 220);
+  --color-secondary: oklch(0.5 0.15 280);
+  --color-accent: oklch(0.7 0.25 160);
+  
+  /* Backgrounds */
+  --color-bg-dark: oklch(0.15 0.02 240);
+  --color-bg-darker: oklch(0.1 0.02 240);
+  
+  /* Textos */
+  --color-text-light: oklch(0.9 0.01 240);
+  --color-text-muted: oklch(0.6 0.02 240);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  background-color: var(--color-bg-darker);
+  color: var(--color-text-light);
+  overflow-x: hidden;
+}
+
+/* Fix para ícones do Leaflet */
+.leaflet-container {
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 1rem;
+  background: rgba(30, 41, 59, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(51, 65, 85, 0.5);
+}
+
+.leaflet-popup-content {
+  margin: 0;
+}
+
+.leaflet-popup-tip {
+  background: rgba(30, 41, 59, 0.95);
+}
+
+/* Animações */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Scrollbar customizado */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-darker);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(0.7 0.25 220);
+}
